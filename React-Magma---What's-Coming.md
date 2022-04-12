@@ -15,6 +15,7 @@ _not in priority order_
 
 * Framework: how could we provide Magma without React? (ie. magma bootstrap?) to be discussed with Matt Guilfoy and Vijay
 * Data Visualization & Charts (is Victory the best option? D3? ChartsJs?)
+* Patterns
 
 ## Tech Debt
 * Documentation updates (new header, navigation grouping, component page structure, props layout.)

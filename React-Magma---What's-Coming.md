@@ -11,6 +11,8 @@
 
 _not in priority order_
 
+* Promote React Magma to more teams. Figure out training opportunities, present at Front End Guild, etc.
+
 ## Business Priorities
 
 * Framework: how could we provide Magma without React? (ie. magma bootstrap?) to be discussed with Matt Guilfoy and Vijay

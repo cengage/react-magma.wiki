@@ -3,7 +3,6 @@
 1. New Branding
 2. Update documentation to use newly branded components
 
-
 ***
 
 
@@ -12,6 +11,8 @@
 _not in priority order_
 
 * Promote React Magma to more teams. Figure out training opportunities, present at Front End Guild, etc.
+* Dig into survey results - schedule 1x1s to get clarification, identify opportunities
+* Slider component
 
 ## Business Priorities
 

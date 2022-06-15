@@ -1,16 +1,16 @@
 # Summary of Changes
 
 ## react-magma-dom
-1. Updates all components to use [new color palette](https://next--upbeat-sinoussi-f675aa.netlify.app/design-intro/colors/) and [font](https://next--upbeat-sinoussi-f675aa.netlify.app/design-intro/typography/) (Work Sans)
-2. Focus states changed from dotted to solid outlines
+* Updates all components to use [new color palette](https://next--upbeat-sinoussi-f675aa.netlify.app/design-intro/colors/) and [font](https://next--upbeat-sinoussi-f675aa.netlify.app/design-intro/typography/) (Work Sans)
+* Focus states changed from dotted to solid outlines
 
 ## react-magma-docs
-1. Face lift! New logo, home page and sidebar to match new colors
-2. All design pages and guidelines have been updated
-3. Updated many examples to fix the CodeSandboxes
+* Face lift! New logo, home page and sidebar to match new colors
+* All design pages and guidelines have been updated
+* Updated many examples to fix the CodeSandboxes
 
 ## @react-magma/dropzone
-1. Updates with new colors
+* Updates with new colors
 
 # List of all Changes
 
@@ -25,15 +25,15 @@
 **TODO**
 
 ## New
-* ButtonGroup: new component
-* Spinner: Adds `isInverse` support
 * Badge: Adds `isInverse` support
-* Modal: Adds `isInverse` support
+* ButtonGroup: new component
 * Card: Adds a `cardCalloutType` of `info`
 * DatePicker: Adds `isInverse` support
-* Heading: `expressive` has a new size of `heading2XLarge`
-* Table: sortable tables have the pointer cursor
+* Heading: `expressive` has a new size, `heading2XLarge`
+* Modal: Adds `isInverse` support
+* Spinner: Adds `isInverse` support
 
-## Changed
+## Changes
+* Table: sortable tables have the pointer cursor
 * Toast: fixes misalignment with closing X
 * Tooltip: fixes z-index bug

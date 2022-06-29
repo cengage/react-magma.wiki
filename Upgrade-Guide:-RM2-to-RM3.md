@@ -13,21 +13,29 @@
 ## @react-magma/dropzone
 * Updates with new colors
 
+
+***
+
+
 # List of all Changes
 
 ## Breaking Changes
-* Alert / Banner / Toast: variant `muted` has been removed
-* Buttons: Margin from buttons have been removed. **Fix:** Use ButtonGroup component to wrap multiple buttons together.
-* Buttons: variant `outline` and color `success` have been removed
-* ProgressBar: `ProgressBarColor` `pop` and `pop02` have been removed
-* Tag: variants `success` and `danger` have been removed
+#### Alert / Banner / Toast
+* variant `muted` has been removed => (TODO) 
 
+#### Buttons
+* Margins from buttons have been removed => Use ButtonGroup component to wrap multiple buttons together
+* Variant `outline` and color `success` have been removed => Replace with `primary` or `secondary`
 
-## How to resolve breaking changes
-**TODO**
+#### ProgressBar
+* `ProgressBarColor` `pop` and `pop02` have been removed => Replace with `primary`
+
+#### Tag
+* variants `success` and `danger` have been removed => Replace with `default` or `primary`
 
 ## New
 * Badge: Adds `isInverse` support
+* Banner: Adds `isInverse` support
 * ButtonGroup: New component
 * Card: Adds a `cardCalloutType` of `info`
 * DatePicker: Adds `isInverse` support
@@ -37,7 +45,7 @@
 
 ## Bug Fixes
 * Input: Fixing position overlap when `isClearable={true}` && `iconPosition="top"`
-* Table: sortable tables have the pointer cursor
+* Table: Sortable tables have the pointer cursor
 * TimePicker: onChange is now called on `Backspace` key press
-* Toast: fixes misalignment with closing X
-* Tooltip: fixes z-index bug
+* Toast: Fixes misalignment with closing X
+* Tooltip: Fixes z-index bug

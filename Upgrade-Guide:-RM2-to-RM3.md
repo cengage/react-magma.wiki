@@ -34,7 +34,7 @@
 * variants `success` and `danger` have been removed => Replace with `default` or `primary`
 
 ## New
-* Badge: Adds `isInverse` support
+* Badge: Adds `isInverse` support. No longer has hover/focus styles.
 * Banner: Adds `isInverse` support
 * ButtonGroup: New component
 * Card: Adds a `cardCalloutType` of `info`

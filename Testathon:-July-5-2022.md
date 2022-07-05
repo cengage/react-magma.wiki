@@ -20,7 +20,7 @@
 ### Table
 * Supports isInverse
 * Sortable tables should have the pointer cursor 
-* Has a new prop `hasOuterBorder`
+* Has a new prop `hasOuterBorder` -- known issue
 
 ### Dropdown
 * Supports isInverse
@@ -52,7 +52,6 @@
 * Container Component (Inverted): text and background colors used when the link inside the warning alert has focus does not have enough contrast. The focus ring also does not have enough contrast.
 * Dropdown Component: the dropdown with custom icon button has a light version where the light blue focus indicator does not have enough contrast against a white background.
 * Dropdown Component: the dropdown with split button has a light version where the light blue focus indicator does not have enough contrast against a white background.
-* Dropdown (With Form) Component: when bringing focus to the password text field, a focus border displays. Then when pressing the Tab key to bring focus to the Show Password button, a focus border displays on the button but is still visible on the text field.
 * Modal Component (Inverse): the light blue color (#B3DBFC) that is used for the focus border on the Show Modal button with an inverse color scheme does not have sufficient contrast on a white background.
 * Tabs (Background Color) Component: text and background colors used for unselected tab does not have enough contrast.
 * Pagination Component: The light blue color (#B3DBFC) that is used for the focus border for the inverse Pagination component does not have sufficient contrast when placed on a purple background (#2A2F77). Current contrast ratio is 2.36:1.

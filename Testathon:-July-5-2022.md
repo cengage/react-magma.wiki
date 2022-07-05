@@ -26,7 +26,7 @@
 * Supports isInverse
 
 ### Badge
-* Supports isInverse. Has correct styles
+* Supports isInverse. Has correct styles (hover/focus)
 
 ### Tooltip
 * Tooltips should have the correct positioning and have the highest z-index

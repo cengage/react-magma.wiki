@@ -13,6 +13,8 @@
 ## @react-magma/dropzone
 * Updates with new colors
 
+## @react-magma/charts
+* This is the only component that doesn't support `isInverse` at this time
 
 ***
 

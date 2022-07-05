@@ -27,6 +27,7 @@
 
 ### Badge
 * Supports isInverse. Has correct styles (hover/focus)
+* Note: We actually removed the distinct hover/focus styling because they're too small to notice anyway, but the cursor does change and they do show focus styling.
 
 ### Tooltip
 * Tooltips should have the correct positioning and have the highest z-index

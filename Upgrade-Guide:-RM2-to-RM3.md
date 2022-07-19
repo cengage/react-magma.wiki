@@ -38,16 +38,20 @@
 ## New
 * Badge: Adds `isInverse` support. No longer has hover/focus styles.
 * Banner: Adds `isInverse` support
-* ButtonGroup: New component
+* ButtonGroup: New component. Should be used to wrap more than one Button or Dropdown.
 * Card: Adds a `cardCalloutType` of `info`
 * DatePicker: Adds `isInverse` support
 * Heading: `expressive` has a new size, `heading2XLarge`
 * Modal: Adds `isInverse` support
+* TablePagination: Adds `isInverse` support
 * Spinner: Adds `isInverse` support
 
 ## Bug Fixes
-* Input: Fixing position overlap when `isClearable={true}` && `iconPosition="top"`
+* Input: Fixes position overlap when `isClearable={true}` && `iconPosition="top"`
 * Table: Sortable tables have the pointer cursor
 * TimePicker: onChange is now called on `Backspace` key press
 * Toast: Fixes misalignment with closing X
 * Tooltip: Fixes z-index bug
+
+## Removed Deprecations
+* Dropdown: `onBeforeShiftFocus` prop

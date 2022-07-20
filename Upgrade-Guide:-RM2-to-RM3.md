@@ -23,10 +23,10 @@
 
 ## Breaking Changes
 #### Alert / Banner / Toast
-* variant `muted` has been removed => (TODO) 
+* variant `muted` has been removed => Check with your team's designer to determine replacement
 
 #### Buttons
-* Margins from buttons have been removed => Use ButtonGroup component to wrap multiple buttons together
+* Margins from buttons have been removed => Use `ButtonGroup` component to wrap multiple buttons or dropdowns together
 * Variant `outline` and color `success` have been removed => Replace with `primary` or `secondary`
 
 #### ProgressBar

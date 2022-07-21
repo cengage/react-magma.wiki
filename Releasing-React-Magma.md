@@ -32,13 +32,13 @@ _This assumes that the `pre` mode has already been entered (npm run version:prer
 **npm run release** calls `changeset publish` which updates the versions and releases to npm.
 
 ## Steps to release
-1. Open a pull request to merge your change from `dev -> main`. * 
+1. Open a pull request to merge your change from `dev -> main`. :star: 
 2. Resolve merge conflicts, if any.
 3. Ensure you have entered `pre` mode. If not, run the command `npm run version:prerelease` and push that change to the `pre.json` file to your branch.
 4. After team approval and green build, merge the pull request
 
 ## Gotchas
-- * Make sure you don't accidentally push a change to `main` before you intended to (for example, while fixing merge conflicts). ALL pushes to `main` will trigger the publish job and can lead to unwanted releases
+- :star:  Make sure you don't accidentally push a change to `main` before you intended to (for example, while fixing merge conflicts). ALL pushes to `main` will trigger the publish job and can lead to unwanted releases
 - If your changeset has different kinds of changes, the version for release will be flattened to the highest semver range:
 ```
 Changesets are designed to be as easy to accumulate as possible. As such, when changesets are consumed with version, we flatten the version bumps into one single bump at the highest semver range specified.

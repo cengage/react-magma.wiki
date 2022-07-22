@@ -10,7 +10,7 @@ We have 2 Publish [Workflows](https://github.com/cengage/react-magma/tree/main/.
 
 ### Latest
 - Triggers when changes are pushed to the `main` branch
-- This releases a new version, depending on what changes are in the changeset (could be major, minor or patch version).
+- This releases a new version, depending on what changes are in the changeset (could be major, minor or patch version *️⃣).
 
 Our `publish-latest` job runs the following commands:
 ```
@@ -26,7 +26,7 @@ _This assumes that the `pre` mode has already been entered (npm run version:prer
 
 **npm run version:pkgs** updates the changelog for all packages with the changeset updates, then deletes the changeset files. It also updates the package versions in the package.json files.
 
-**npm run release** calls `changeset publish` which updates the versions and releases to npm.
+**npm run release** calls `changeset publish` releases to npm.
 
 ## Steps to release
 1. Open a pull request to merge your change from `dev -> main`. :star: 
@@ -36,7 +36,8 @@ _This assumes that the `pre` mode has already been entered (npm run version:prer
 
 ## Gotchas
 - :star:  Make sure you don't accidentally push a change to `main` before you intended to (for example, while fixing merge conflicts). ALL pushes to `main` will trigger the publish job and can lead to unwanted releases
-- If your changeset has different kinds of changes, the version for release will be flattened to the highest semver range:
+- To confirm what version is going to be released, you can locally run the Publish commands (without pushing it to the branch). The package.json files will get updated with `npm run version:pkgs` and you'll be able to see the version number you are publishing along with the updated dependencies.
+- *️⃣ If your changeset has different kinds of changes, the version for release will be flattened to the highest semver range:
 ```
 Changesets are designed to be as easy to accumulate as possible. As such, when changesets are consumed with version, we flatten the version bumps into one single bump at the highest semver range specified.
 

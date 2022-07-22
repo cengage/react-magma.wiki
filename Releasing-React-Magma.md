@@ -1,7 +1,4 @@
-# Releasing React Magma
-
 react-magma uses `@changesets/cli` for versioning and publishing.
-
 
 ## Github Workflows Publish Job
 

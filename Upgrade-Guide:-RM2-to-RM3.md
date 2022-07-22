@@ -1,3 +1,5 @@
+**NOTE: react-magma-dom version 3.0.0 was an accidental release. Please use ^3.1.x.**
+
 # Summary of Changes
 
 ## react-magma-dom
@@ -12,6 +14,13 @@
 
 ## @react-magma/dropzone
 * Updates with new colors
+
+## @react-magma/header
+* Updates with new colors
+
+## @react-magma/schema-renderer
+* Updates with new colors, uses ButtonGroup.
+* _NOTE: this package is still in BETA._
 
 ## @react-magma/charts
 * This is the only component that doesn't support `isInverse` at this time

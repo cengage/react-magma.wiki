@@ -33,6 +33,7 @@ _This assumes that the `pre` mode has already been entered (npm run version:prer
 2. Resolve merge conflicts, if any.
 3. Ensure you have entered `pre` mode. If not, run the command `npm run version:prerelease` and push that change to the `pre.json` file to your branch.
 4. After team approval and green build, merge the pull request
+5. When this gets merged, the automation will automatically merge main back into dev so the dev branch will be ready to go for future development.
 
 ## Gotchas
 - :star:  Make sure you don't accidentally push a change to `main` before you intended to (for example, while fixing merge conflicts). ALL pushes to `main` will trigger the publish job and can lead to unwanted releases

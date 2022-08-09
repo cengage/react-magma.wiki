@@ -44,6 +44,90 @@
 #### Tag
 * variants `success` and `danger` have been removed => Replace with `default` or `primary`
 
+#### Theme Colors
+`magma.theme.colors` [object](https://github.com/cengage/react-magma/blob/dev/packages/react-magma-dom/src/theme/magma.ts#L449) has changed: there are no `foundation`, `pop`, `neutral02-09`, `tint`, `shade` colors. Instead, colors were simplified.
+<details>
+<summary>Click to expand</summary>
+
+```
+const colors = {
+ primary: primaryColors.primary500,
+ secondary: secondaryColors.secondary500,
+ tertiary: tertiaryColors.tertiary500,
+ neutral: neutralColors.neutral500,
+ info: infoColors.info500,
+ danger: dangerColors.danger500,
+ warning: warningColors.warning500,
+ success: successColors.success500,
+
+ primary100: '#E8E9F8',
+ primary200: '#BABDE9',
+ primary300: '#8B91DA',
+ primary400: '#5D65CB',
+ primary500: '#3942B0',
+ primary600: '#292F7C',
+ primary700: '#1A1E51',
+
+ secondary500: '#FEE449',
+ secondary600: '#FEDA0D',
+ secondary700: '#ECC901',
+
+ tertiary500: '#CDDEFF',
+ tertiary600: '#A2C1FF',
+ tertiary700: '#79A5FF',
+
+ neutral100: '#FFFFFF', // white
+ neutral200: '#F5F5F5',
+ neutral300: '#D4D4D4',
+ neutral400: '#8D8D8D',
+ neutral500: '#707070',
+ neutral600: '#5A5A5A',
+ neutral700: '#454545',
+ neutral800: '#2D2D2D',
+ neutral900: '#000000', // black
+
+ info100: '#E8F5FC',
+ info200: '#A6DEFF',
+ info300: '#2FB3FF',
+ info400: '#009AF3',
+ info500: '#0074B7',
+ info600: '#005F96',
+ info700: '#004A75',
+
+ danger100: '#FDEFEE',
+ danger200: '#FAAEB0',
+ danger300: '#E8716D',
+ danger400: '#E24943',
+ danger500: '#D32821',
+ danger600: '#A91F1A',
+ danger700: '#7F1714',
+
+ warning100: '#FCEEE5',
+ warning200: '#F6CDB2',
+ warning300: '#E98B4C',
+ warning400: '#E06A1C',
+ warning500: '#AD5115',
+ warning600: '#8D4311',
+ warning700: '#6E340E',
+
+ success100: '#E3FAEA',
+ success200: '#ACF0C1',
+ success300: '#3EDD6E',
+ success400: '#21B94E',
+ success500: '#178037',
+ success600: '#136A2D',
+ success700: '#0F5323',
+
+ focus: infoColors.info500,
+ focusInverse: infoColors.info200,
+
+ border: neutralColors.neutral300,
+ borderInverse: 'rgba(255,255,255,0.25)',
+};
+```
+
+</details>
+
 ## New
 * Badge: Adds `isInverse` support. No longer has hover/focus styles.
 * Banner: Adds `isInverse` support

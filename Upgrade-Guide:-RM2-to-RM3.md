@@ -45,7 +45,8 @@
 * variants `success` and `danger` have been removed => Replace with `default` or `primary`
 
 #### Theme Colors
-`magma.theme.colors` [object](https://github.com/cengage/react-magma/blob/dev/packages/react-magma-dom/src/theme/magma.ts#L449) has changed: there are no `foundation`, `pop`, `neutral02-09`, `tint`, `shade` colors. Instead, colors were simplified.
+`magma.theme.colors` [object](https://github.com/cengage/react-magma/blob/dev/packages/react-magma-dom/src/theme/magma.ts#L449) has changed: there are no `foundation`, `pop`, `neutral02-09`, `tint`, `shade` colors. Instead, colors were simplified and restructured to be more flexible for any future changes to the color palette. 
+
 <details>
 <summary>Click to expand</summary>
 
@@ -148,3 +149,16 @@ const colors = {
 
 ## Removed Deprecations
 * Dropdown: `onBeforeShiftFocus` prop
+
+# Cengage Specific FAQ
+## Do I need to upgrade my app?
+The reason for this change was to bring the new Cengage branding into React Magma, an ask from the marketing team. Teams looking to apply this branding to their apps should look to upgrade to RM3. However, if your team does **not** need this new look and feel, there is no urgency or requirement to upgrade.
+
+## Will RM2 receive future updates?
+We will continue to fix critical bugs in RM2. All new features will be considered individually to determine if they will be part of RM2 or be exclusive to RM3. 
+
+## Have other teams upgraded? 
+The FXT team spiked on the level of effort to upgrade their app to RM3: [wiki](https://wiki.cengage.com/x/pdVPE). All other teams looking to upgrade can use that documentation as a reference.
+
+## How often does RM plan to introduce breaking changes?
+Our goal is to **not** introduce breaking changes when possible, so we don't expect this to happen again in the foreseeable future. 

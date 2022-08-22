@@ -162,3 +162,6 @@ The FXT team spiked on the level of effort to upgrade their app to RM3: [wiki](h
 
 ## How often does RM plan to introduce breaking changes?
 Our goal is to **not** introduce breaking changes when possible, so we don't expect this to happen again in the foreseeable future. 
+
+## Is there an easy color mapping to replace RM2 colors with RM3 colors?
+No. Please work with your team's designer to determine what colors to use.

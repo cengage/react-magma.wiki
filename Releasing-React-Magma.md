@@ -39,7 +39,7 @@ _This assumes that the `pre` mode has already been entered (npm run version:prer
 ## Gotchas
 - :star:  Make sure you don't accidentally push a change to `main` before you intended to (for example, while fixing merge conflicts). ALL pushes to `main` will trigger the publish job and can lead to unwanted releases
 - To confirm what version is going to be released, you can locally run the Publish commands (without pushing it to the branch). The package.json files will get updated with `npm run version:pkgs` and you'll be able to see the version number you are publishing along with the updated dependencies.
-- 🔀 If the `Sync main -> dev` step fails, fix it manually by doing the following: 
+- 🔀 If the `Sync main -> dev` step fails, fix it manually by creating a new branch from `dev`, then `git pull origin main`. Fix the merge conflicts by doing the following:  
   - Remove all the `.md` changeset files from the `.changeset` directory
   - For the `package.json` files, resolve the conflicts with what is coming from main. Ultimately, we don't want the prerelease versions. Update something that looks like `"version": "1.0.2-next.0"` to be `"version": "1.0.2"`. 
   - For the `Changelogs`, make sure the logs look right and are up to date for the appropriate versions.

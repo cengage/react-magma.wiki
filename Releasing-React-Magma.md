@@ -33,11 +33,17 @@ _This assumes that the `pre` mode has already been entered (npm run version:prer
 2. Resolve merge conflicts, if any.
 3. Ensure you have entered `pre` mode. If not, run the command `npm run version:prerelease` and push that change to the `pre.json` file to your branch.
 4. After team approval and green build, merge the pull request
-5. When this gets merged, the automation will automatically merge main back into dev so the dev branch will be ready to go for future development.
+5. When this gets merged, the automation will automatically merge main back into dev so the dev branch will be ready to go for future development. Occasionally, this step fails. Look below at 🔀 for details on how to fix it. 
+6. After the release is complete, make an announcement in the #react-magma chat
 
 ## Gotchas
 - :star:  Make sure you don't accidentally push a change to `main` before you intended to (for example, while fixing merge conflicts). ALL pushes to `main` will trigger the publish job and can lead to unwanted releases
 - To confirm what version is going to be released, you can locally run the Publish commands (without pushing it to the branch). The package.json files will get updated with `npm run version:pkgs` and you'll be able to see the version number you are publishing along with the updated dependencies.
+- 🔀 If the `Sync main -> dev` step fails, fix it manually by doing the following: 
+  - Remove all the `.md` changeset files from the `.changeset` directory
+  - For the `package.json` files, resolve the conflicts with what is coming from main. Ultimately, we don't want the prerelease versions. Update something that looks like `"version": "1.0.2-next.0"` to be `"version": "1.0.2"`. 
+  - For the `Changelogs`, make sure the logs look right and are up to date for the appropriate versions.
+  - [Example PR](https://github.com/cengage/react-magma/pull/897)
 - *️⃣ If your changeset has different kinds of changes, the version for release will be flattened to the highest semver range:
 ```
 Changesets are designed to be as easy to accumulate as possible. As such, when changesets are consumed with version, we flatten the version bumps into one single bump at the highest semver range specified.

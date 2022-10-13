@@ -30,10 +30,14 @@ _This assumes that the `pre` mode has already been entered (npm run version:prer
 
 ## Steps to release
 1. Open a pull request to merge your change from `dev -> main`. :star: 
-2. Resolve merge conflicts, if any.
+  - `git checkout main`
+  - `git pull`
+  - `git checkout -b "build/releaseX.X.X"`
+  - `git pull origin dev`
+2. Resolve merge conflicts, if any. Run the unit tests to make sure they all pass.
 3. Ensure you have entered `pre` mode. If not, run the command `npm run version:prerelease` and push that change to the `pre.json` file to your branch.
-4. After team approval and green build, merge the pull request
-5. When this gets merged, the automation will automatically merge main back into dev so the dev branch will be ready to go for future development. Occasionally, this step fails. Look below at 🔀 for details on how to fix it. 
+4. After team approval and green build, merge the pull request.
+5. When this gets merged, the automation will automatically merge main back into dev (Sync main -> dev step) so the dev branch will be ready to go for future development. Occasionally, this step fails. Look below at 🔀 for details on how to fix it. 
 6. After the release is complete, make an announcement in the #react-magma chat
 
 ## Gotchas

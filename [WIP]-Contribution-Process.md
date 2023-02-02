@@ -15,13 +15,44 @@ The team meets monthly to discuss that month's priorities. Those issues are move
 
 Commit messages are typically in the format: `type(componentName): Description`. The description should be passive and explain **what** was fixed, not **how**. For example, `fix(button): Fix spacing issue around buttons`. 
 
-# Pull Requests
-- Description should match the format above from the commit message
+# Committing Code
+
+This project adheres to [SemVer](https://semver.org/) and enforces a specific commit message format. Commit messages for this project follow [the conventional commit format](https://www.conventionalcommits.org/en/v1.0.0-beta.2/). This is enforced with a commit-msg hook via [Husky](https://github.com/typicode/husky) which also runs linting, prettier and tests prior to allowing a commit.
+
+To make it easier to adhere to this format, there is a root level npm script that will help format your commit message. After adding your files to the git stage, run: `npm run cm`
+
+## Pull Requests
+- Summary should match the format above from the commit message (this will be automatic if you use the script above)
 - Assign the PR to yourself
-- Use label `ready for review` when the PR needs code review, and `needs design feedback` when it needs design review
+- Use label `ready for review` when the PR needs code review, and `needs design feedback` when it needs to be reviewed by a designer
 - Request review from the appropriate people
-- Under the Development section on the right, link the PR to the appropriate issues
+- Under the Development section on the right, link the PR to the appropriate issue(s)
 - PRs do not need to be under the React Magma project, only issues
+
+## Checklist
+Each new PR will have a checklist:
+* changeset has been added
+* I have made corresponding changes to the documentation
+* New and existing unit tests pass locally with my changes
+* I have added tests that prove my fix is effective or that my feature works
+
+## Changeset
+Most of our pull requests will require a [changeset](https://github.com/changesets/changesets/blob/main/docs/adding-a-changeset.md). This step is important because it organizes our changes and makes sure that when we release, we release the correct version numbers based on the types of pending changes.
+
+We have a changeset-bot that will automatically comment on PRs to flag whether a changeset is missing or not. You can add a changeset by clicking on that message and updating the content, or it can be done manually. A pull request without a changeset will fail the merge step. 
+
+To manually add a changeset, add a new `.md` file under the `.changeset` directory. This file can have any name, it just has to be unique. The content of that file will look something like this:
+```
+---
+'react-magma-dom': minor
+---
+
+feat(toggleButton): New Toggle Button component
+```
+
+Line 2 needs to include the name of the package that the change is going to: 'react-magma-dom', '@react-magma/dropzone', 'react-magma-docs', etc. After the colon, include the kind of change: patch, minor or major. Line 5 will include a brief description of the change, likely the same as the pull request summary. If there's a breaking change, include that in Line 6: `Breaking Change: (description)`.
+
+When we release, all of the changesets get aggregated to create our [Changelog](https://react-magma.cengage.com/version/3.2.1/api-intro/changelog/). 
 
 # Testing
 - Once the PR has been merged and the build has succeeded, move the issue to the `Ready for QA` column

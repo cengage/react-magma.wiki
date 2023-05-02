@@ -21,11 +21,17 @@ A typical snapshot test case renders a UI component, takes a snapshot, then comp
 ## Manual Testing
 - Before merging a pull request, it should have a list of testing steps in the description. It should outline the edge cases that should be considered, and those that the developer accounted for and manually tested themselves.
 - After a pull request is merged, each change should be manually tested. Manual testing should be done by a QA, Designer, or any other developer. Manual testing should take place first in the documentation site, then storybook.
+
 ### Documentation site:
 - Confirm the change is appropriately documented
 - Confirm all props are visible and well documented
-- Test all CodeSandbox examples behave as expected. Test the props and use cases
+
+#### CodeSandbox:
+- Confirm there are no errors or warnings
+- Test all CodeSandbox examples behave as expected
+- Test every prop and all the use cases listed in the testing notes
 - When it makes sense, try to play with that component in a more complex way, combining it with others or having multiple of the same in a page
+- Test the hook functions (onClick/onChange/etc)
  
 ### Storybook:
 - Confirm there are no accessibility issues

@@ -36,9 +36,10 @@ _This assumes that the `pre` mode has already been entered (npm run version:prer
   - `git pull origin dev`
 2. Resolve merge conflicts, if any. Run the unit tests to make sure they all pass.
 3. Ensure you have entered `pre` mode. If not, run the command `npm run version:prerelease` and push that change to the `pre.json` file to your branch.
-4. After team approval and green build, merge the pull request.
-5. When this gets merged, the automation will automatically merge main back into dev (Sync main -> dev step) so the dev branch will be ready to go for future development. Occasionally, this step fails. Look below at 🔀 for details on how to fix it. 
-6. After the release is complete, make an announcement in the #react-magma chat
+4. Clean up the CHANGELOG by removing all the entries of the patch versions. The CHANGELOG will be recreated on publish.
+5. After team approval and green build, merge the pull request.
+6. When this gets merged, the automation will automatically merge main back into dev (Sync main -> dev step) so the dev branch will be ready to go for future development. Occasionally, this step fails. Look below at 🔀 for details on how to fix it. 
+7. After the release is complete, make an announcement in the #react-magma chat
 
 ## Releasing from the patch branch
 1. Open a pull request to merge your change from `dev-patch -> patch-3.x.x`. :star: 
@@ -46,7 +47,7 @@ _This assumes that the `pre` mode has already been entered (npm run version:prer
   - `git pull`
   - `git checkout -b "build/releaseX.X.X"`
   - Manually `git cherry-pick` every commit from dev that needs to be part of this release
-2. Resolve merge conflicts. There will be some in the package.json files and changelog. Run the unit tests to make sure they all pass.
+2. Resolve merge conflicts. There will be some in the package.json files and changelog. Clean up the CHANGELOG by removing all the entries of the patch versions. Run the unit tests to make sure they all pass.
 3. The version in the react-magma-dom package.json should be of the last released version. The pipeline process will up this version (depending on the changes, will release a major/minor/patch).
 4. Ensure you have entered `pre` mode. If not, run the command `npm run version:prerelease` and push that change to the `pre.json` file to your branch. The react-magma-dom version in this file should also have the last released version.
 

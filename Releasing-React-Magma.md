@@ -33,7 +33,7 @@ _This assumes that the `pre` mode has already been entered (npm run version:prer
   - `git checkout main`
   - `git pull`
   - `git checkout -b "build/releaseX.X.X"`
-  - `git pull origin dev`
+  - `git pull origin dev` (or `git merge dev`)
 2. Resolve merge conflicts, if any. Run the unit tests to make sure they all pass.
 3. Ensure you have entered `pre` mode. If not, run the command `npm run version:prerelease` and push that change to the `pre.json` file to your branch.
 4. Clean up the CHANGELOG by removing all the entries of the patch versions. The CHANGELOG will be recreated on publish.
@@ -42,11 +42,12 @@ _This assumes that the `pre` mode has already been entered (npm run version:prer
 7. After the release is complete, make an announcement in the #react-magma chat
 
 ## Releasing from the patch branch
+0. Ensure that all commits in `dev` are also in `dev-patch`. If not, start by opening a PR in `dev-patch` that cherry-picks every commit from `dev` that should be part of this release. Note that any commits that update the package-lock may cause issues.
 1. Open a pull request to merge your change from `dev-patch -> patch-3.x.x`. :star: 
   - `git checkout patch-3.x.x`
   - `git pull`
   - `git checkout -b "build/releaseX.X.X"`
-  - Manually `git cherry-pick` every commit from dev that needs to be part of this release
+  - `git pull origin dev-patch` (or `git merge dev-patch`)
 2. Resolve merge conflicts. There will be some in the package.json files and changelog. Clean up the CHANGELOG by removing all the entries of the patch versions. Run the unit tests to make sure they all pass.
 3. The version in the react-magma-dom package.json should be of the last released version. The pipeline process will up this version (depending on the changes, will release a major/minor/patch).
 4. Ensure you have entered `pre` mode. If not, run the command `npm run version:prerelease` and push that change to the `pre.json` file to your branch. The react-magma-dom version in this file should also have the last released version.

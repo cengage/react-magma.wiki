@@ -23,5 +23,14 @@ Components reviewed:
 * Inputs
 * LineChart
 * Modal
-*
-*
+* Pagination
+* PasswordInput
+* RadioButton
+* Select
+* Table
+* Tabs
+* TimePicker
+* Toggle
+* Tooltip
+* Transition
+

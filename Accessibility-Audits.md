@@ -10,7 +10,7 @@ Every so often, we work with [Perkins Access](https://perkinsaccess.org/?gad_sou
 Components to be reviewed:
 * CarbonCharts
 
-### November 2022
+### June 2022
 Components reviewed:
 * Accordion
 * Button

@@ -1,6 +1,6 @@
 # Accessibility Audits
 
-Every so often, we work with [Perkins Access](https://perkinsaccess.org/?gad_source=1&gclid=EAIaIQobChMI6oaqh_aKhAMV32lHAR0QwAwZEAAYASAAEgJrh_D_BwE) to verify our components.
+We work with [Perkins Access](https://perkinsaccess.org/?gad_source=1&gclid=EAIaIQobChMI6oaqh_aKhAMV32lHAR0QwAwZEAAYASAAEgJrh_D_BwE) to verify our components.
 
 [WCAG Assessment Results](https://c1eib860.caspio.com/dp/ca36400029c9e947c0384cad93c4)
 

@@ -57,6 +57,9 @@ Line 2 needs to include the name of the package that the change is going to: 're
 
 When we release, all of the changesets get aggregated to create our [Changelog](https://react-magma.cengage.com/version/3.2.1/api-intro/changelog/). 
 
+# Merging
+Pull requests require at least 1 dev approval. If the changes involve any design/styling work, it also requires 1 designer approval.
+
 # Testing
 - Once the PR has been merged and the build has succeeded, move the issue to the `Ready for QA` column
 - Add any necessary notes or instructions for testing the issue

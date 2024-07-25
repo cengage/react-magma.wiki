@@ -18,3 +18,6 @@
 ## Pull Request
 * https://docs-preview-{PR_Number}--upbeat-sinoussi-f675aa.netlify.app/
 * https://storybook-preview-{PR_Number}--upbeat-sinoussi-f675aa.netlify.app/
+
+## Kanban board
+* https://github.com/orgs/cengage/projects/1/views/7

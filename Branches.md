@@ -1,0 +1,4 @@
+- `main`: last v4 released version
+- `dev`: current development, v4
+- `patch-3.x.x`: last v3 released version
+- `dev-patch`: current development, v3

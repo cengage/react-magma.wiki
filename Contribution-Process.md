@@ -1,5 +1,5 @@
 # Active Work
-The team meets monthly to discuss that month's priorities. Those issues are moved to the current iteration and work begins. 
+The team meets monthly to discuss that month's priorities. Those issues are moved to the current iteration and work begins. We use the term "iteration" to capture a month's worth of work (as opposed to the traditional 2-week sprint). Our work in progress is captured in this board: https://github.com/orgs/cengage/projects/1/views/7. Any unassigned ticket can be picked up by anybody. We meet twice a week to discuss ticket statuses. 
 
 # Types of Changes
 - feat: a new feature
@@ -19,7 +19,7 @@ Commit messages are typically in the format: `type(componentName): Description`.
 
 This project adheres to [SemVer](https://semver.org/) and enforces a specific commit message format. Commit messages for this project follow [the conventional commit format](https://www.conventionalcommits.org/en/v1.0.0-beta.2/). This is enforced with a commit-msg hook via [Husky](https://github.com/typicode/husky) which also runs linting, prettier and tests prior to allowing a commit.
 
-To make it easier to adhere to this format, there is a root level npm script that will help format your commit message. After adding your files to the git stage, run: `npm run cm`
+To make it easier to adhere to this format, there is a root level npm script that will help format your commit message. After adding your files to the git stage, run: `npm run cm`. Note that this is **optional**.
 
 ## Pull Requests
 - Summary should match the format above from the commit message (this will be automatic if you use the script above)
@@ -29,15 +29,18 @@ To make it easier to adhere to this format, there is a root level npm script tha
 - Under the Development section on the right, link the PR to the appropriate issue(s)
 - PRs do not need to be under the React Magma project, only issues
 
+For contributors who are part of the project, opening a PR will trigger preview links for storybook and the docs site right in the pull request. This can be used to test the changes without having to pull down the code. Contributors who fork the project will not have the aforementioned previews.
+
 ## Checklist
-Each new PR will have a checklist:
+Each new PR will have a checklist and a space for testing notes:
 * changeset has been added
+* Pull request description is descriptive
 * I have made corresponding changes to the documentation
 * New and existing unit tests pass locally with my changes
 * I have added tests that prove my fix is effective or that my feature works
 
 ## Changeset
-Most of our pull requests will require a [changeset](https://github.com/changesets/changesets/blob/main/docs/adding-a-changeset.md). This step is important because it organizes our changes and makes sure that when we release, we release the correct version numbers based on the types of pending changes.
+All of our pull requests will require a [changeset](https://github.com/changesets/changesets/blob/main/docs/adding-a-changeset.md). This step is important because it organizes our changes and makes sure that when we release, we release the correct version numbers based on the types of pending changes.
 
 We have a changeset-bot that will automatically comment on PRs to flag whether a changeset is missing or not. You can add a changeset by clicking on that message and updating the content, or it can be done manually. A pull request without a changeset will fail the merge step. 
 
@@ -56,6 +59,6 @@ When we release, all of the changesets get aggregated to create our [Changelog](
 
 # Testing
 - Once the PR has been merged and the build has succeeded, move the issue to the `Ready for QA` column
-- Add any necessary notes or instructions for QAs in the issue
-- The QA team will review and close the issues
+- Add any necessary notes or instructions for testing the issue
+- Another engineer will review and close the issue
 - There may be some issues, like documentation updates, that do not need to be tested. Those can be moved directly to the `Done` column.

@@ -53,9 +53,14 @@ To manually add a changeset, add a new `.md` file under the `.changeset` directo
 feat(toggleButton): New Toggle Button component
 ```
 
-Line 2 needs to include the name of the package that the change is going to: 'react-magma-dom', '@react-magma/dropzone', 'react-magma-docs', etc. After the colon, include the kind of change: patch, minor or major. Line 5 will include a brief description of the change, likely the same as the pull request summary. If there's a breaking change, include that in Line 6: `Breaking Change: (description)`.
+Line 2 needs to include the name of the package that the change is going to: 'react-magma-dom', '@react-magma/dropzone', 'react-magma-docs', etc. After the colon, include the kind of change: patch, minor or major (see below). Line 5 will include a brief description of the change, likely the same as the pull request summary. If there's a breaking change, include that in Line 6: `Breaking Change: (description)`.
 
 When we release, all of the changesets get aggregated to create our [Changelog](https://react-magma.cengage.com/version/3.2.1/api-intro/changelog/). 
+
+### Major vs Minor vs Patch
+- MAJOR version when you make a breaking change (uncommon)
+- MINOR version when you add functionality in a backward compatible manner
+- PATCH version when you make backward compatible bug fixes (most common)
 
 # Merging
 Pull requests require at least 1 dev approval. If the changes involve any design/styling work, it also requires 1 designer approval.

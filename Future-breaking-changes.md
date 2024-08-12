@@ -1,4 +1,4 @@
-This is a list of breaking changes we may want to include in a future major version upgrade:
+This is a list of possible breaking changes we may want to include in a future major version upgrade:
 
 1. Button: Updating the prop names for colors
 2. Button: Update the name of ButtonVariants.link (Perkins ask)

@@ -36,7 +36,7 @@ _This assumes that the `pre` mode has already been entered (npm run version:prer
   - `git pull origin dev` (or `git merge dev`)
 2. Resolve merge conflicts, if any. Run the unit tests to make sure they all pass.
 3. Ensure you have entered `pre` mode. If not, run the command `npm run version:prerelease` and push that change to the `pre.json` file to your branch.
-4. Clean up the CHANGELOG by removing all the entries of the patch versions. The CHANGELOG will be recreated on publish. Add react-magma-dom changes to the CHANGELOG.mdx.
+4. Clean up the CHANGELOG by removing all the entries of the patch versions. The CHANGELOG will be recreated on publish. You do NOT have to add react-magma-dom changes to the CHANGELOG.mdx as it happens automatically.
 5. Do some manual testing on the docs site and storybook to confirm all the changes behave as expected.
 6. After team approval and green build, merge the pull request.
 7. When this gets merged, the automation will automatically merge main back into dev (Sync main -> dev step) so the dev branch will be ready to go for future development. Occasionally, this step fails. Look below at 🔀 for details on how to fix it. 

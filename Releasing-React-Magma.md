@@ -50,7 +50,7 @@ _This assumes that the `pre` mode has already been entered (npm run version:prer
   - `git checkout -b "build/releaseX.X.X"`
   - `git pull origin dev-patch` (or `git merge dev-patch`)
 2. Resolve merge conflicts. There will be some in the package.json files and changelog. Clean up the CHANGELOG by removing all the entries of the patch versions. Run the unit tests to make sure they all pass.
-3. Remove changelogs for any non-react-magma change. We don't want to have 2 releases for the other packages.
+3. Remove changelogs/changesets for any non-react-magma-dom change. We don't want to have 2 releases for the other packages.
 4. The version in the react-magma-dom package.json should be of the last released version. The pipeline process will up this version (depending on the changes, will release a major/minor/patch).
 5. Ensure you have entered `pre` mode. If not, run the command `npm run version:prerelease` and push that change to the `pre.json` file to your branch. The react-magma-dom version in this file should also have the last released version.
 

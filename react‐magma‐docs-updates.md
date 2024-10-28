@@ -8,9 +8,9 @@ We have a lot of exciting work planned for our docs site, and it'll need to happ
 3. Delete landing page and redirect `https://react-magma.cengage.com/` to `https://react-magma.cengage.com/version/latest/` ([#872](https://github.com/cengage/react-magma/issues/872))
    * Note: this is tricky right now because we have 2 versions (and plan to continue to support 2 versions). `latest` is the last released and we may need to force it to be latest of version 4 (or 5 once we have it)
 
-4. Figure out if we can change our versioning urls from `https://react-magma.cengage.com/version/4.6.0/api/alert/` to `https://4-6-0.react-magma.cengage.com/alert` 
+4. Figure out if we can change our versioning urls from `https://react-magma.cengage.com/version/4.6.0/api/alert/` to `https://react-magma.cengage.com/4.6.0/api/alert/` 
    * This would improve indexing for search
-   * As a side note, when netlify does a release, they do publish pages like this `https://4-6-0--upbeat-sinoussi-f675aa.netlify.app`. If we can't achieve the ideal solution above, would this be helpful?
+   * We should try to match how https://getbootstrap.com/docs/5.3/getting-started/introduction/ handles versioning
 
 5. Improve Google Indexing and add sitemap XML ([#921](https://github.com/cengage/react-magma/issues/921))
 

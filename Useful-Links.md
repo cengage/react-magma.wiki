@@ -5,6 +5,8 @@
 * https://react-magma.cengage.com/version/4.4.0/
 * https://react-magma.cengage.com/version/3.8.0/
 
+_There is no storybook link per release_
+
 ## Development
 
 ### Version 4

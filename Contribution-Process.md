@@ -32,7 +32,7 @@ To make it easier to adhere to this format, there is a root level npm script tha
 For contributors who are part of the project, opening a PR will trigger preview links for storybook and the docs site right in the pull request. This can be used to test the changes without having to pull down the code. Contributors who fork the project will not have the aforementioned previews.
 
 ## Checklist
-Each new PR will have a checklist and a space for testing notes:
+Each new PR will have a checklist and a space for testing notes. Please fill these out before marking it ready for review:
 * changeset has been added
 * Pull request description is descriptive
 * I have made corresponding changes to the documentation
@@ -70,3 +70,6 @@ Pull requests require at least 1 dev approval. If the changes involve any design
 - Add any necessary notes or instructions for testing the issue
 - Another engineer will review and close the issue
 - There may be some issues, like documentation updates, that do not need to be tested. Those can be moved directly to the `Done` column.
+
+## Testing a ticket
+For the engineer testing someone else's ticket, review the testing notes on the ticket or the pull request. Walk through those steps, check storybook examples, check the documentation site, and play around in CodeSandbox. It's important we test components with other combinations of props and try to think of all the use cases. Leave a comment on the original ticket with the use cases you've tested. If it looks good, move the ticket to Done. If it needs more work, assign the ticket to the original developer and move it back to the To Do column with explicit notes on the outstanding issue.

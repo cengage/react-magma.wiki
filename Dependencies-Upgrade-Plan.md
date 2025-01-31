@@ -10,6 +10,20 @@
 | **6** | **Gatsby 3.x → 5.x** + official plugins. |
 | **7** | **Cleanup**: remove unnecessary polyfills, finalize codebase refactors, etc. |
 
+Related Issues
+
+| Phase                                           | Task                                             | GitHub Issue # |
+|------------------------------------------------|-------------------------------------------------|---------------|
+| Phase 1: Prep & Low-Risk Minor/Patch Updates   | Upgrade minor/patch dependencies               | [#1643](https://github.com/cengage/react-magma/issues/1643) |
+| Phase 2: Babel, ESLint & TypeScript (Pre-React) | Upgrade Babel dependencies                     | [#1644](https://github.com/cengage/react-magma/issues/1644) |
+| Phase 2: Babel, ESLint & TypeScript (Pre-React) | Upgrade ESLint & TypeScript dependencies       | [#1645](https://github.com/cengage/react-magma/issues/1645) |
+| Phase 2: Babel, ESLint & TypeScript (Pre-React) | Upgrade commitlint, changesets, and husky      | [#1646](https://github.com/cengage/react-magma/issues/1646) |
+| Phase 3: React 17 → React 18                    | Upgrade React to version 18                    | [#1647](https://github.com/cengage/react-magma/issues/1647) |
+| Phase 4: Testing Infrastructure (Post-React 18) | Upgrade Jest & Testing Library                 | [#1648](https://github.com/cengage/react-magma/issues/1648) |
+| Phase 5: Storybook & UI Libraries               | Upgrade Storybook to latest version            | [#1649](https://github.com/cengage/react-magma/issues/1649) |
+| Phase 6: Gatsby & Major Bundlers                | Upgrade Gatsby to version 5                    | [#1650](https://github.com/cengage/react-magma/issues/1650) |
+
+
 ## **Phase 1: Prep & Low-Risk Minor/Patch Updates**
 
 **Goal**: Update packages that typically do not introduce significant breaking changes.

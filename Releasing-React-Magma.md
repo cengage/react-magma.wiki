@@ -42,7 +42,7 @@ _This assumes that the `pre` mode has already been entered (npm run version:prer
 7. When this gets merged, the automation will automatically merge main back into dev (Sync main -> dev step) so the dev branch will be ready to go for future development. Occasionally, this step fails. Look below at 🔀 for details on how to fix it. 
 8. After the release is complete, make an announcement in the #react-magma channel
 
-## Releasing from the patch branch
+## Releasing from the patch branch (WE WILL NO LONGER RELEASE PATCH -- keeping this for future reference, but not needed)
 0. First, ensure that `patch-* -> dev-patch` branches are in sync (whether automatically or manually after the release). Then, ensure that all commits in `dev` are also in `dev-patch`. If not, start by opening a PR in `dev-patch` that cherry-picks every commit from `dev` that should be part of this release. Note that any commits that update the package-lock may cause issues.
 1. Open a pull request to merge your change from `dev-patch -> patch-3.x.x`. :star: 
   - `git checkout patch-3.x.x`

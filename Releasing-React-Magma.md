@@ -36,11 +36,12 @@ _This assumes that the `pre` mode has already been entered (npm run version:prer
   - `git pull origin dev` (or `git merge dev`)
 2. Resolve merge conflicts, if any. Run the unit tests to make sure they all pass.
 3. Ensure you have entered `pre` mode. If not, run the command `npm run version:prerelease` and push that change to the `pre.json` file to your branch.
-4. Clean up the CHANGELOG by removing all the entries of the patch versions. The CHANGELOG will be recreated on publish. You do NOT have to add react-magma-dom changes to the CHANGELOG.mdx as it happens automatically.
-5. Do some manual testing on the docs site and storybook to confirm all the changes behave as expected.
+4. Clean up the CHANGELOG by removing all the entries of the patch versions. Remove any unnecessary/duplicate changeset entries for react-magma-dom that consumers don't need to see. The CHANGELOG will be recreated on publish. 
+5. Do some high level manual testing on the docs site and storybook to confirm all the changes behave as expected.
 6. After team approval and green build, merge the pull request.
-7. When this gets merged, the automation will automatically merge main back into dev (Sync main -> dev step) so the dev branch will be ready to go for future development. Occasionally, this step fails. Look below at 🔀 for details on how to fix it. 
-8. After the release is complete, make an announcement in the #react-magma channel
+7. When this gets merged, the automation will automatically merge main back into dev (Sync main -> dev step) so the dev branch will be ready to go for future development. Occasionally, this step fails. Look below at 🔀 for details on how to fix it. This must happen before any new PRs get merged into dev.
+8. After the release is complete, make an announcement in the team channel so the appropriate person can post to the public channel.
+9. Create a release in GitHub: https://github.com/cengage/react-magma/releases/new. Copy/paste the changesets from changelog.mdx.
 
 ## Releasing from the patch branch (WE WILL NO LONGER RELEASE PATCH -- keeping this for future reference, but not needed)
 0. First, ensure that `patch-* -> dev-patch` branches are in sync (whether automatically or manually after the release). Then, ensure that all commits in `dev` are also in `dev-patch`. If not, start by opening a PR in `dev-patch` that cherry-picks every commit from `dev` that should be part of this release. Note that any commits that update the package-lock may cause issues.

@@ -18,7 +18,8 @@ What we can test:
 - simulating user interaction with the website
 - running `Sandbox` examples and verifying that they work as expected
 - accessibility testing (Storybook or React Magma Website?)
-- Visual regression testing for the React Magma website using screenshots.
+- visual regression testing for the React Magma website using screenshots.
+
 
  For acessability testing and following for [Web Content Accessibility Guidelines(WCAG)](https://www.w3.org/TR/WCAG21/) we can use [Axe-Playwright](https://www.npmjs.com/package/axe-playwright?activeTab=readme)
 

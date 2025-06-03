@@ -25,4 +25,6 @@ What we can test:
 
 [Achieving WCAG Standard with Playwright Accessibility Tests](https://medium.com/@merisstupar11/achieving-wcag-standard-with-playwright-accessibility-tests-f634b6f9e51d)
 
+Also, we can create scenarios for testing components: [example](https://stash.cengage.com/projects/MTS/repos/caldera-playwright/browse/src/tests/groups/scenarios/groups.feature) 
+
 

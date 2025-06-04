@@ -27,7 +27,7 @@ What we can test:
 
 Also, we can create scenarios for testing components: [example](https://stash.cengage.com/projects/MTS/repos/caldera-playwright/browse/src/tests/groups/scenarios/groups.feature) 
 
-How another UI-libraries use Playwright:
+**How another UI-libraries use Playwright:**
 
 - [Material-UI](https://github.com/mui/material-ui/tree/master/test/e2e-website) - uses for website testing.
 - [PrimeReact](https://github.com/primefaces/primereact) -  doesn't use it.

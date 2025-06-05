@@ -34,7 +34,7 @@ Also, we can create scenarios for testing components: [example](https://stash.ce
 - [Chakra-UI](https://github.com/chakra-ui/chakra-ui/tree/main) -  doesn't use it.
 - [Carbon](https://github.com/carbon-design-system/carbon/tree/main) - added Playwright as a dependency, but doesn't use it in tests.
 
-Playwright doesn't have the possibility of testing screen readers out of the box. However, there is guidepup-playwright, which provides the possibility to test screen readers on different browsers and systems. 
+Playwright doesn't have the possibility of testing screen readers out of the box. However, there is guidepup-playwright, which provides the possibility to test screen readers on different browsers and systems:
 
 - [guidepup-playwrightd-docs](https://www.guidepup.dev/docs/intro)
 - [guidepup-playwright-github](https://github.com/guidepup/guidepup-playwright)

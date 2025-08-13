@@ -57,3 +57,22 @@ This is required because the legacy version has different emotion/styled handlin
 
 ---
 
+## To test locally with act:
+   1. Install act: https://github.com/nektos/act
+   2. Install Docker (required by act)
+   3. Run: act push -W .github/workflows/deploy-v4-docs.yml and uncomment all lines.
+
+If you need extra dependencies for act, add them in a step like:
+```yml
+       - name: Setup for ACT
+         run: |
+           apt-get update && apt-get install sudo -y
+       - name: Install ACT dependencies
+         run: |
+           sudo apt-get install git jq -y
+       - name: Clone Repository
+         run: |
+           git clone https://github.com/cengage/react-magma.git .
+           git fetch --tags
+           git checkout react-magma-dom@${{ matrix.version }}
+```

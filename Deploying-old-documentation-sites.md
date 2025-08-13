@@ -1,0 +1,59 @@
+# Deploying Old Documentation Versions
+
+This guide explains how contributors can deploy documentation for older versions of React Magma. This is useful when netlify removed old deployments every 90 days.
+
+
+### Supported Legacy Versions
+
+This guide is for deploying documentation for:
+- **Version 2.6.0**
+- **Version 3.11.0** 
+- **All v4.x versions**
+
+---
+### GitHub Actions Workflows
+The project uses several deployment workflows:
+
+1. **`deploy-v2-docs.yml`** - Special workflow for v2.6.0 deployment
+2. **`deploy-v4-docs.yml`** - workflow for all v4 sites
+1. **`deploy-v2-docs.yml`** - Special workflow for v3 deployment
+
+---
+
+## Deploying Version 2.6.0 Documentation
+
+Version 2.6.0 requires special handling due to legacy dependencies and build requirements.
+
+### Prerequisites
+- Access to push to the `chore/deploy-v2-docs` branch
+
+### Steps to Deploy
+
+1. **Create or update the deployment branch:**
+   ```bash
+   git checkout -b chore/deploy-v2-docs
+   ```
+
+2. **Trigger the workflow:**
+   The `deploy-v2-docs.yml` workflow automatically triggers on pushes to the `chore/deploy-v2-docs` branch.
+
+3. **Monitor the deployment:**
+   - Check the Actions tab in GitHub for workflow progress
+   - The workflow will:
+     - Checkout the `react-magma-dom@2.6.0` tag
+     - Install dependencies with `--legacy-peer-deps`
+     - Add required emotion imports for legacy compatibility
+     - Build docs with `NODE_OPTIONS=--openssl-legacy-provider`
+     - Deploy to Netlify with alias `2.6.0`
+
+### Special Considerations for v2.6.0
+
+The deployment includes a special step to handle styling dependencies:
+```bash
+echo "import _styled from '@emotion/styled';" | cat - packages/react-magma-dom/dist/esm/index.js > temp && mv temp packages/react-magma-dom/dist/esm/index.js
+```
+
+This is required because the legacy version has different emotion/styled handling.
+
+---
+

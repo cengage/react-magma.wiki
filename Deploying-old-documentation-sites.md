@@ -15,7 +15,7 @@ This guide is for deploying documentation for:
 The project uses several deployment workflows:
 
 1. **`deploy-v2-docs.yml`** - Special workflow for v2.6.0 deployment
-2. **`deploy-v4-docs.yml`** - workflow for all v4 sites
+2. **`publish-old.yml`** - workflow for all v4 sites
 1. **`deploy-v2-docs.yml`** - Special workflow for v3 deployment
 
 ---
@@ -46,12 +46,14 @@ Version 2.6.0 requires special handling due to legacy dependencies and build req
      - Build docs with `NODE_OPTIONS=--openssl-legacy-provider`
      - Deploy to Netlify with alias `2.6.0`
 
-### Special Considerations for v2.6.0
+### Special Considerations for v2.6.0 and v4.3.0
 
 The deployment includes a special step to handle styling dependencies:
 ```bash
 echo "import _styled from '@emotion/styled';" | cat - packages/react-magma-dom/dist/esm/index.js > temp && mv temp packages/react-magma-dom/dist/esm/index.js
 ```
+
+**For v4.3.0, use node 20+**
 
 This is required because the legacy version has different emotion/styled handling.
 

@@ -38,6 +38,7 @@ _This assumes that the `pre` mode has already been entered (npm run version:prer
 3. Ensure you have entered `pre` mode. If not, run the command `npm run version:prerelease` and push that change to the `pre.json` file to your branch.
 4. Ensure package versions are correct (especially for charts, dropzone, etc.)
 4. Clean up the CHANGELOG by removing all the entries of the patch versions. Remove any unnecessary/duplicate changeset entries for react-magma-dom that consumers don't need to see. The CHANGELOG will be recreated on publish. 
+-- (Laura): I like to run `npm run version:exit` -> ` npm run version:pkgs` to ensure it all looks good. Then `cd packages/react-magma-dom` -> `npm run copy-changelog` to ensure the changelog is getting copied correctly. Once it looks good, I discard these changes.
 5. Do some high level manual testing on the docs site and storybook to confirm all the changes behave as expected.
 6. After team approval and green build, merge the pull request.
 7. When this gets merged, the automation will automatically merge main back into dev (Sync main -> dev step) so the dev branch will be ready to go for future development. Occasionally, this step fails. Look below at 🔀 for details on how to fix it. This must happen before any new PRs get merged into dev.

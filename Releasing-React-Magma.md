@@ -36,6 +36,7 @@ _This assumes that the `pre` mode has already been entered (npm run version:prer
   - `git pull origin dev` (or `git merge dev`)
 2. Resolve merge conflicts, if any. Run the unit tests to make sure they all pass.
 3. Ensure you have entered `pre` mode. If not, run the command `npm run version:prerelease` and push that change to the `pre.json` file to your branch.
+4. Ensure package versions are correct (especially for charts, dropzone, etc.)
 4. Clean up the CHANGELOG by removing all the entries of the patch versions. Remove any unnecessary/duplicate changeset entries for react-magma-dom that consumers don't need to see. The CHANGELOG will be recreated on publish. 
 5. Do some high level manual testing on the docs site and storybook to confirm all the changes behave as expected.
 6. After team approval and green build, merge the pull request.

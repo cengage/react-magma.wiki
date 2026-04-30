@@ -72,7 +72,7 @@ Version 3.11.0 requires special handling.
    ```
 
 2. **Trigger the workflow:**
-   The `publish-v3-docs.yml` workflow automatically triggers on pushes to the `chore/deploy-v3-docs` branch.
+   The `deploy-v3-docs.yml` workflow automatically triggers on pushes to the `chore/deploy-v3-docs` branch.
 
 ---
 

@@ -15,8 +15,8 @@ This guide is for deploying documentation for:
 The project uses several deployment workflows:
 
 1. **`deploy-v2-docs.yml`** - Special workflow for v2.6.0 deployment
-2. **`publish-old.yml`** - workflow for all v4 sites
-1. **`deploy-v2-docs.yml`** - Special workflow for v3 deployment
+2. **`deploy-v3-docs.yml`** - Special workflow for v3 deployment
+3. **`publish-old.yml`** - workflow for all v4 sites
 
 ---
 
@@ -57,6 +57,25 @@ This is required because the legacy version has different emotion/styled handlin
 
 ---
 
+## Deploying Version 3.11.0 Documentation
+
+Version 3.11.0 requires special handling.
+
+### Prerequisites
+- Access to push to the `chore/deploy-v3-docs` branch
+
+### Steps to Deploy
+
+1. **Create or update the deployment branch:**
+   ```bash
+   git checkout chore/deploy-v3-docs
+   ```
+
+2. **Trigger the workflow:**
+   The `publish-v3-docs.yml` workflow automatically triggers on pushes to the `chore/deploy-v3-docs` branch.
+
+---
+
 ## Deploying Version 4.3.0 Documentation
 
 Version 4.3.0 requires special handling.
@@ -72,7 +91,7 @@ Version 4.3.0 requires special handling.
    ```
 
 2. **Trigger the workflow:**
-   The `publish-old.yml` workflow automatically triggers on pushes to the `chore/deploy-v2-docs` branch.
+   The `publish-old.yml` workflow automatically triggers on pushes to the `chore/deployOldDocs` branch.
 
 ### Special Considerations for and v4.3.0
 change node version to 20+

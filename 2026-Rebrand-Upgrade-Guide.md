@@ -5,8 +5,17 @@ No removed aria-/roles, data-testid hooks, or element-tag swaps.
 
 # What version should I upgrade to?
 
-If you’re current using v4, you’ll upgrade to v6.
-If you’re currently using v5, you’ll upgrade to v7.
+## Currently using v4.x
+* Upgrade to react-magma-dom v6.0.0
+* Upgrade to charts ???
+* Upgrade to dropzone ???
+* Upgrade to icons ???
+
+## Currently using v5.x
+* Upgrade to react-magma-dom v7.0.0
+* Upgrade to charts ???
+* Upgrade to dropzone ???
+* Upgrade to icons ???
 
 ## Meaning of different versions 
 * v4.x: blurple theme + React 17 support

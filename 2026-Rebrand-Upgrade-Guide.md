@@ -3,6 +3,17 @@ The 2026 Magma theme is a major release (v6 & v7) that replaces the legacy color
 No breaking changes in @react-magma/charts or @react-magma/dropzone (color-only changes).
 No removed aria-/roles, data-testid hooks, or element-tag swaps.
 
+# What version should I upgrade to?
+
+If you’re current using v4, you’ll upgrade to v6.
+If you’re currently using v5, you’ll upgrade to v7.
+
+## Meaning of different versions 
+* v4.x: blurple theme + React 17 support
+* v5.x: blurple theme + React 18 support
+* v6.x: new rebranded blue theme + React 17 support
+* v7.x: new rebranded blue theme + React 18 support
+
 # Breaking changes
 
 1. **40 theme color tokens removed** from Colors interface / magma.colors (e.g. primary100–700, secondary500–700, tertiary500–700, info100–700, danger100–400/600/700, warning100–400/600/700, success100–400/600/700).

@@ -7,15 +7,15 @@ No removed aria-/roles, data-testid hooks, or element-tag swaps.
 
 ## Currently using v4.x
 * Upgrade to react-magma-dom v6.0.0
-* Upgrade to charts ???
-* Upgrade to dropzone ???
-* Upgrade to icons ???
+* Upgrade to charts 16.0.0
+* Upgrade to dropzone 16.0.0
+* No change to icons
 
 ## Currently using v5.x
 * Upgrade to react-magma-dom v7.0.0
-* Upgrade to charts ???
-* Upgrade to dropzone ???
-* Upgrade to icons ???
+* Upgrade to charts 15.0.0
+* Upgrade to dropzone 15.0.0
+* No change to icons
 
 ## Meaning of different versions 
 * v4.x: blurple theme + React 17 support
